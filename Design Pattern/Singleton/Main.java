@@ -1,9 +1,5 @@
 package SingletonImp;
 
-import SingletonImp.Logger;
-
-import SingletonImp.Singleton;
-
 public class Main {
     public static void main(String[] args) {
 
