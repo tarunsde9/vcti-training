@@ -22,9 +22,3 @@ public class Q4 {
         throw new CustomException("Exception from methodC");
     }
 }
-
-class CustomException extends Exception {
-    public CustomException(String message) {
-        super(message);
-    }
-}
