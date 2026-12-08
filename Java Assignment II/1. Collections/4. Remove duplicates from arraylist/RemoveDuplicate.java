@@ -34,4 +34,3 @@ public class RemoveDuplicate {
         System.out.println(arr.toString());
     }
 }
-
