@@ -1,9 +1,3 @@
-class Main {
-    public static void main(String[] args) {
-        firstNonRepeatingCharacter.fnrc("TarunKumar");
-    }
-}
-
 public class firstNonRepeatingCharacter {
     public static void fnrc(String target) {
         int[] hash = new int[26];

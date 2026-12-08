@@ -1,3 +1,4 @@
+class LinkedList {
 // LinkedList reversal logic:
 
 void reverse() {
@@ -16,7 +17,6 @@ void reverse() {
     head = prev;
 }
 
-Main.java
 class Main {
     public static void main(String[] args) {
         LinkedList ll = new LinkedList();
@@ -39,4 +39,5 @@ class Main {
         System.out.println();
         ll.printValues();
     }
+}
 }
