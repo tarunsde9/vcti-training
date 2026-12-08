@@ -1,14 +1,5 @@
 package CountCalls;
 
-public class Thread1 extends Thread {
-    @Override
-    public void run() {
-        for(int i=1; i<=2; i++) {
-            CountCalls.callFunction();
-        }
-    }
-}
-
 public class CountCalls {
     private static int count=0;
     synchronized public static void callFunction() {
