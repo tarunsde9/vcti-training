@@ -3,11 +3,11 @@ import java.util.Scanner;
 public class Solution {
 
     public static void main(String[] args) {
-        NewBook nb = new NewBook();
+        MyBook mb = new MyBook();
         Scanner sc = new Scanner(System.in);
         String title = sc.nextLine();
-        nb.setTitle(title);
-        System.out.println("The title is: " + nb.getTitle());
+        mb.setTitle(title);
+        System.out.println("The title is: " + mb.getTitle());
     }
 }
 
@@ -19,7 +19,7 @@ abstract class Book{
     }
 }
 
-class NewBook extends Book {
+class MyBook extends Book {
     @Override
     void setTitle(String s) {
         this.title = s;
