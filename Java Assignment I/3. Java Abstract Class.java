@@ -1,9 +1,9 @@
-import java.util.*;
+import java.util.Scanner;
 
 public class Solution {
 
     public static void main(String[] args) {
-        NewBook nb = new MyBook();
+        NewBook nb = new NewBook();
         Scanner sc = new Scanner(System.in);
         String title = sc.nextLine();
         nb.setTitle(title);
